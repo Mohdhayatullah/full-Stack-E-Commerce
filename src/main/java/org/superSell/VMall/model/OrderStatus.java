@@ -1,0 +1,1 @@
+package org.superSell.VMall.model;enum OrderStatus {    CREATED,    CONFIRMED,    SHIPPED,    DELIVERED,    CANCELLED,    RETURNED}

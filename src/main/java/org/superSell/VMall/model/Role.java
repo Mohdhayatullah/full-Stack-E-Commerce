@@ -1,0 +1,1 @@
+package org.superSell.VMall.model;public enum Role {    USER,    ADMIN,    SELLER}

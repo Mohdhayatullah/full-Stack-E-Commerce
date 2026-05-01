@@ -1,0 +1,1 @@
+package org.superSell.VMall.model;enum PaymentStatus {    PENDING,    SUCCESS,    FAILED,    REFUNDED}

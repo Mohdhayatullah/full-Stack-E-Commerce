@@ -1,0 +1,1 @@
+package org.superSell.VMall.repository;import org.springframework.data.jpa.repository.JpaRepository;import org.springframework.stereotype.Repository;import org.superSell.VMall.model.ProductImage;@Repositorypublic interface ProductImageRepo extends JpaRepository<ProductImage,Long> {}

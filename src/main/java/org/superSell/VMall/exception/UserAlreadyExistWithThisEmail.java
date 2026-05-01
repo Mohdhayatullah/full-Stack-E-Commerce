@@ -1,0 +1,1 @@
+package org.superSell.VMall.exception;public class UserAlreadyExistWithThisEmail extends RuntimeException {  public UserAlreadyExistWithThisEmail(String message) {    super(message);  }}

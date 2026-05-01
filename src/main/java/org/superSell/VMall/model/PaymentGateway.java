@@ -1,0 +1,1 @@
+package org.superSell.VMall.model;enum PaymentGateway {    RAZORPAY,    STRIPE,    PAYPAL}
