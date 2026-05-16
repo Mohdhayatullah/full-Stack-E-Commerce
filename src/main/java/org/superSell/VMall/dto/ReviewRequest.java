@@ -1,0 +1,1 @@
+package org.superSell.VMall.dto;import lombok.Getter;import lombok.NoArgsConstructor;import lombok.Setter;@Getter@Setter@NoArgsConstructorpublic class ReviewRequest {//    private Long user_id;//    private Long product_d;    private Double rating;    private String comment;}

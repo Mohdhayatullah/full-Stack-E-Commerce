@@ -1,0 +1,1 @@
+package org.superSell.VMall.dto;import lombok.Getter;import lombok.NoArgsConstructor;import lombok.Setter;@Getter@Setter@NoArgsConstructorpublic class CategoryRequestDTO {    private String name;    // If null → root category    private Long parentId;}

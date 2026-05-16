@@ -1,1 +1,1 @@
-package org.superSell.VMall.model;enum PaymentMethod {    COD,    CARD,    UPI,    NET_BANKING,    WALLET}
+package org.superSell.VMall.model;public enum PaymentMethod {    COD,    CARD,    UPI,    NET_BANKING,    WALLET}

@@ -1,0 +1,1 @@
+package org.superSell.VMall.dto;import lombok.Data;import lombok.NoArgsConstructor;import org.superSell.VMall.model.PaymentMethod;import java.util.List;@Data@NoArgsConstructorpublic class OrderRequestDTO {    private Long addressId;    private PaymentMethod paymentMethod;    private List<OrderItemRequestDTO> items;}

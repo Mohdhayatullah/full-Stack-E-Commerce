@@ -1,0 +1,1 @@
+package org.superSell.VMall.dto;import lombok.Getter;import lombok.NoArgsConstructor;import lombok.Setter;@Getter@Setter@NoArgsConstructorpublic class CartItemRequest {    private Long id;    private Long cart_id;    private Long product_id;    private int quantity;}

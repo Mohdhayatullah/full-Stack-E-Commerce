@@ -1,0 +1,1 @@
+package org.superSell.VMall.dto;import lombok.Data;import lombok.NoArgsConstructor;import java.math.BigDecimal;@Data@NoArgsConstructorpublic class OrderItemResponseDTO {    private Long productId;    private String productName;    private BigDecimal price;    private int quantity;    private BigDecimal subtotal;}

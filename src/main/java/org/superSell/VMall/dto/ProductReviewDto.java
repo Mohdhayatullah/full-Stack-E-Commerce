@@ -1,0 +1,1 @@
+package org.superSell.VMall.dto;import lombok.Getter;import lombok.NoArgsConstructor;import lombok.Setter;import org.superSell.VMall.model.Review;import java.util.ArrayList;import java.util.List;@Getter@Setter@NoArgsConstructorpublic class ProductReviewDto {    private Long product_id;    private List<Review> reviews = new ArrayList<>();}

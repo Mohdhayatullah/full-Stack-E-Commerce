@@ -1,0 +1,1 @@
+package org.superSell.VMall.dto;import lombok.Data;import lombok.NoArgsConstructor;import org.superSell.VMall.model.CartItem;import java.util.ArrayList;import java.util.List;@Data@NoArgsConstructorpublic class CartDto {    private Long id;    private Long user_id;    private List<CartItem> cartItemList = new ArrayList<>();}

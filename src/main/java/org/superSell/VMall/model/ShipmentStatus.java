@@ -1,1 +1,1 @@
-package org.superSell.VMall.model;enum ShipmentStatus {    PENDING,    SHIPPED,    IN_TRANSIT,    DELIVERED}
+package org.superSell.VMall.model;public enum ShipmentStatus {    PENDING,    SHIPPED,    IN_TRANSIT,    DELIVERED}

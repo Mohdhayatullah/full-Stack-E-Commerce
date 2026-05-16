@@ -1,1 +1,1 @@
-package org.superSell.VMall.model;enum AddressType {    HOME,    OFFICE}
+package org.superSell.VMall.model;public enum AddressType {    HOME,    OFFICE}
